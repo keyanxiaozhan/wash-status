@@ -1,0 +1,587 @@
+{
+  "updatedAt": "2026-12-07T10:47:10+08:00",
+  "error": null,
+  "piles": [
+    {
+      "name": "东南校区工训楼-左",
+      "ok": true,
+      "free": 7,
+      "busy": 3,
+      "unavailable": 0,
+      "unknown": 0,
+      "total": 10,
+      "ports": [
+        {
+          "chargeIndex": "1",
+          "portName": "1",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "2",
+          "portName": "2",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "3",
+          "portName": "3",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "4",
+          "portName": "4",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "5",
+          "portName": "5",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "6",
+          "portName": "6",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "7",
+          "portName": "7",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "8",
+          "portName": "8",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "9",
+          "portName": "9",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "10",
+          "portName": "10",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        }
+      ],
+      "error": null,
+      "online": true
+    },
+    {
+      "name": "东南校区工训楼-中",
+      "ok": true,
+      "free": 3,
+      "busy": 7,
+      "unavailable": 0,
+      "unknown": 0,
+      "total": 10,
+      "ports": [
+        {
+          "chargeIndex": "1",
+          "portName": "1",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "2",
+          "portName": "2",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "3",
+          "portName": "3",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "4",
+          "portName": "4",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "5",
+          "portName": "5",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "6",
+          "portName": "6",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "7",
+          "portName": "7",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "8",
+          "portName": "8",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "9",
+          "portName": "9",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "10",
+          "portName": "10",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        }
+      ],
+      "error": null,
+      "online": true
+    },
+    {
+      "name": "东南校区工训楼-右",
+      "ok": true,
+      "free": 5,
+      "busy": 5,
+      "unavailable": 0,
+      "unknown": 0,
+      "total": 10,
+      "ports": [
+        {
+          "chargeIndex": "1",
+          "portName": "1",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "2",
+          "portName": "2",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "3",
+          "portName": "3",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "4",
+          "portName": "4",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "5",
+          "portName": "5",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "6",
+          "portName": "6",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "7",
+          "portName": "7",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "8",
+          "portName": "8",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "9",
+          "portName": "9",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "10",
+          "portName": "10",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        }
+      ],
+      "error": null,
+      "online": true
+    },
+    {
+      "name": "南食堂南侧-左",
+      "ok": true,
+      "free": 10,
+      "busy": 0,
+      "unavailable": 0,
+      "unknown": 0,
+      "total": 10,
+      "ports": [
+        {
+          "chargeIndex": "1",
+          "portName": "1",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "2",
+          "portName": "2",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "3",
+          "portName": "3",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "4",
+          "portName": "4",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "5",
+          "portName": "5",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "6",
+          "portName": "6",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "7",
+          "portName": "7",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "8",
+          "portName": "8",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "9",
+          "portName": "9",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "10",
+          "portName": "10",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        }
+      ],
+      "error": null,
+      "online": true
+    },
+    {
+      "name": "南食堂南侧-右",
+      "ok": true,
+      "free": 8,
+      "busy": 2,
+      "unavailable": 0,
+      "unknown": 0,
+      "total": 10,
+      "ports": [
+        {
+          "chargeIndex": "1",
+          "portName": "1",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "2",
+          "portName": "2",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "3",
+          "portName": "3",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "4",
+          "portName": "4",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "5",
+          "portName": "5",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "6",
+          "portName": "6",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "7",
+          "portName": "7",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "8",
+          "portName": "8",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "9",
+          "portName": "9",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        },
+        {
+          "chargeIndex": "10",
+          "portName": "10",
+          "rawStatus": "idle",
+          "statusText": "空闲",
+          "group": "free"
+        }
+      ],
+      "error": null,
+      "online": true
+    },
+    {
+      "name": "生态楼-左",
+      "ok": true,
+      "free": 0,
+      "busy": 10,
+      "unavailable": 0,
+      "unknown": 0,
+      "total": 10,
+      "ports": [
+        {
+          "chargeIndex": "1",
+          "portName": "1",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "2",
+          "portName": "2",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "3",
+          "portName": "3",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "4",
+          "portName": "4",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "5",
+          "portName": "5",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "6",
+          "portName": "6",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "7",
+          "portName": "7",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "8",
+          "portName": "8",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "9",
+          "portName": "9",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "10",
+          "portName": "10",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        }
+      ],
+      "error": null,
+      "online": true
+    },
+    {
+      "name": "生态楼-右",
+      "ok": true,
+      "free": 0,
+      "busy": 10,
+      "unavailable": 0,
+      "unknown": 0,
+      "total": 10,
+      "ports": [
+        {
+          "chargeIndex": "1",
+          "portName": "1",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "2",
+          "portName": "2",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "3",
+          "portName": "3",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "4",
+          "portName": "4",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "5",
+          "portName": "5",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "6",
+          "portName": "6",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "7",
+          "portName": "7",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "8",
+          "portName": "8",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "9",
+          "portName": "9",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        },
+        {
+          "chargeIndex": "10",
+          "portName": "10",
+          "rawStatus": "busy",
+          "statusText": "繁忙",
+          "group": "busy"
+        }
+      ],
+      "error": null,
+      "online": true
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+# ===== 私密文件：绝不提交 =====
+# 登录态（等同于你的账号权限）
+token.txt
+token_hidden.txt
+
+# 抓包记录（含真实 token）
+hits.jsonl
+hits.json
+
+# 本地 MITM 代理的 CA 私钥，泄露等于允许别人 MITM 你的流量
+certs/
+
+# ===== 本地产物 =====
+__pycache__/
+*.pyc
+result.json
+server_test.log
+static.log
+*.log
+
+# ===== 需要提交（公开托管）=====
+# index.html      —— 静态页面
+# status.json     —— 数据源（只有空闲数，无任何凭证）
+# server.py       —— 后端
+# update_status.py—— 数据生产脚本
+# update-status.yml —— Actions 定时任务

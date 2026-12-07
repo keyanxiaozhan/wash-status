@@ -1,0 +1,9 @@
+name = "wash-status"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "."
+
+# 环境变量在 Pages 控制台配置（不要写在这里）：
+#   Settings → Environment variables → WASHPAYER_TOKEN  （类型选 Secret）
+#
+# 或用 CLI 配置：
+#   npx wrangler pages secret put WASHPAYER_TOKEN --project-name wash-status

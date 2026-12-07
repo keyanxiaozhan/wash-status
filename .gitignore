@@ -24,3 +24,6 @@ static.log
 # server.py       —— 后端
 # update_status.py—— 数据生产脚本
 # update-status.yml —— Actions 定时任务
+
+# Cloudflare Pages
+.wrangler/
